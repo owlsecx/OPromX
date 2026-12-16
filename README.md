@@ -19,9 +19,7 @@ Prometheus · Alertmanager · Pushgateway · node_exporter · blackbox_exporter 
 
 ---
 
-> ⚠️ **AUTHORISED USE ONLY.** Offline by design — OPromX only reads files, never
-> modifies them and makes no network connections. Audit only systems you own or
-> are authorised to assess.
+> ⚠️ **AUTHORISED USE ONLY** — Offline by design — OPromX only reads files, never modifies them and makes no network connections. Audit only systems you own or are authorised to assess. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -60,6 +58,12 @@ CI-friendly SARIF with real CWE/ATT&CK context.
 - Export **TXT / MD / JSON / CSV / SARIF**; `--fail-on` for CI gating
 - **Hardened templates**, a `--demo` self-test and secret masking
 - Interactive menu TUI and a non-interactive CLI
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
