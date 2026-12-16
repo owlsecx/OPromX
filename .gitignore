@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# OPromX output / config
+*.sarif
+*.json
+*.csv
+*.md
+config.json
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

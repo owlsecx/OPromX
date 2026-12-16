@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OPromX
+GenericName=Prometheus Stack Config Auditor
+Comment=Offline Prometheus-stack config auditor — prometheus.yml, Alertmanager, Pushgateway, exporters, web-config TLS/auth & flags; CWE + ATT&CK, SARIF
+Exec=x-terminal-emulator -e bash -c "OPromX; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=Security;System;Monitor;
+Keywords=OPromX;owlsec;prometheus;alertmanager;blackbox;node-exporter;audit;sarif;
+StartupNotify=true

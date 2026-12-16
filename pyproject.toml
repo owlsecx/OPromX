@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opromx"
+version = "1.0"
+description = "Prometheus Monitoring-Stack Configuration Auditor — offline, read-only audit of prometheus.yml, web-config.yml, alertmanager.yml, blackbox.yml and component flags: admin/lifecycle APIs, exposure, TLS, bcrypt, inline secrets, remote_write, gossip, SSRF and permissions, scored A+…F with CWE + MITRE ATT&CK and TXT/MD/JSON/CSV/SARIF export"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["prometheus", "alertmanager", "blackbox-exporter", "node-exporter", "audit", "security", "sarif", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: System Administrators",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Monitoring",
+    "Topic :: System :: Systems Administration",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OPromX = "opromx.entry_point:main"
+
+[tool.setuptools]
+packages = ["opromx"]
