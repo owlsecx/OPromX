@@ -8,7 +8,7 @@ version = "1.0"
 description = "Prometheus Monitoring-Stack Configuration Auditor — offline, read-only audit of prometheus.yml, web-config.yml, alertmanager.yml, blackbox.yml and component flags: admin/lifecycle APIs, exposure, TLS, bcrypt, inline secrets, remote_write, gossip, SSRF and permissions, scored A+…F with CWE + MITRE ATT&CK and TXT/MD/JSON/CSV/SARIF export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["prometheus", "alertmanager", "blackbox-exporter", "node-exporter", "audit", "security", "sarif", "owlsec"]
 classifiers = [
